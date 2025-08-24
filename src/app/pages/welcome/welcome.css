@@ -1,0 +1,58 @@
+/* Reutiliza la estética del login, adaptada al home */
+
+/* Contenedor principal */
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 2em;
+  background-color: #171717;
+  border-radius: 25px;
+  transition: .4s ease-in-out;
+  text-align: center;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.home:hover {
+  transform: scale(1.02);
+  border: 1px solid black;
+}
+
+/* Encabezado */
+#welcome-heading {
+  color: #ffffff;
+  font-size: 1.8em;
+  margin: 0.5em 0;
+}
+
+/* Texto descriptivo */
+.welcome-text {
+  color: #d3d3d3;
+  font-size: 1em;
+  max-width: 500px;
+}
+
+/* Botones */
+.home-buttons {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.button {
+  padding: 0.7em 1.5em;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  transition: .3s ease-in-out;
+  background-color: #252525;
+  color: white;
+  cursor: pointer;
+}
+
+.button{
+  background-color: black;
+  color: white;
+}

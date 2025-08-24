@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+.container {
+  max-width: 700px;
+  margin: 10vh auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: #171717;
+  border-radius: 25px;
+  padding: 2.5rem;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+  transition: 0.4s ease-in-out;
+  text-align: center;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  border: 1px solid #000;
+}
+
+.error-code {
+  font-size: clamp(3rem, 10vw, 6rem);
+  margin: 0;
+  line-height: 1;
+}
+
+.error-msg {
+  margin: 0.5em 0 1.5em 0;
+  color: #d3d3d3;
+  font-size: 1.2em;
+}
+
+.button,
+.button-outline {
+  display: inline-block;
+  padding: 0.7em 1.5em;
+  border-radius: 8px;
+  text-decoration: none;
+  margin: 0.3em;
+  transition: 0.3s ease-in-out;
+  font-size: 1em;
+}
+
+.button {
+  background: #252525;
+  color: white;
+  border: none;
+}
+
+.button:hover {
+  background: black;
+}
+
+.button-outline {
+  border: 1px solid #333;
+  background: transparent;
+  color: #e5e5e5;
+}
+
+.button-outline:hover {
+  background: #151515;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin-top: 2em;
+  color: #d3d3d3;
+  text-align: left;
+}
+
+.list li {
+  margin: 0.4em 0;
+  padding: 0.6em;
+  background: #151515;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+}
+
+.footer {
+  margin-top: 1.5em;
+  color: #9a9a9a;
+  font-size: 0.9em;
+}
